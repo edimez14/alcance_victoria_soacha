@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ministerio G.A.N.G - Alcance Victoria Soacha</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/gang.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="spinner"></div>
+        <p>Cargando Bendiciones...</p>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-map-marker-alt"></i>
+                <h1>Alcance <span>Victoria</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="gang.html" class="active">Ministerio G.A.N.G</a></li>
+                    <li><a href="victory_home.html">Victory Home</a></li>
+                    <li><a href="index.html#nosotros">Nosotros</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gang-hero">
+        <div class="hero-content">
+            <div class="gang-logo">
+                <i class="fas fa-fire gang-icon"></i>
+                <h1 class="gang-title">G.<span>A</span>.N.<span>G</span></h1>
+            </div>
+            <h2>Generación Apostólica con Nuevo Guerrero</h2>
+            <p>Jóvenes apasionados por Dios transformando su generación</p>
+            <div class="hero-buttons">
+                <a href="#unete" class="btn-gold">Únete Ahora</a>
+                <a href="#eventos" class="btn-outline">Próximos Eventos</a>
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="floating-icons">
+                <i class="fas fa-cross"></i>
+                <i class="fas fa-dove"></i>
+                <i class="fas fa-hands-praying"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-star"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About G.A.N.G -->
+    <section id="acerca" class="section gang-about">
+        <div class="container">
+            <div class="section-header">
+                <h2>¿Qué es G.A.N.G?</h2>
+                <div class="gold-bar"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>G.A.N.G es el ministerio de jóvenes de Alcance Victoria Soacha, enfocado en formar una generación apasionada por Cristo, comprometida con su propósito y transformadora de su entorno.</p>
+                    
+                    <div class="values-grid">
+                        <div class="value-item fade-in">
+                            <div class="value-icon">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <h3>Visión</h3>
+                            <p>Ser una generación que impacta y transforma la sociedad a través del evangelio de Jesucristo.</p>
+                        </div>
+                        
+                        <div class="value-item fade-in">
+                            <div class="value-icon">
+                                <i class="fas fa-flag"></i>
+                            </div>
+                            <h3>Misión</h3>
+                            <p>Discipular jóvenes en su relación con Dios, desarrollando su identidad en Cristo y su propósito divino.</p>
+                        </div>
+                        
+                        <div class="value-item fade-in">
+                            <div class="value-icon">
+                                <i class="fas fa-hand-holding-heart"></i>
+                            </div>
+                            <h3>Valores</h3>
+                            <p>Fe, integridad, servicio, comunidad y pasión por Dios son nuestros pilares fundamentales.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgIDxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjMzMzIiAvPgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTUwLCAxMjApIj4KICAgICAgICA8Y2lyY2xlIHI9IjUwIiBmaWxsPSIjRkJEIj48L2NpcmNsZT4KICAgICAgICA8Y2lyY2xlIGN4PSItNDAiIHI9IjQwIiBmaWxsPSIjN0JCIj48L2NpcmNsZT4KICAgICAgICA8Y2lyY2xlIGN4PSI0MCIgY3k9Ii00MCIgcj0iMzUiIGZpbGw9IiM5QkYiPjwvY2lyY2xlPgogICAgICAgIDxjaXJjbGUgY3g9IjQwIiBjeT0iNDAiIHI9IjMwIiBmaWxsPSIjRkJEIj48L2NpcmNsZT4KICAgICAgICA8Y2lyY2xlIGN4PSItNDAiIGN5PSI0MCIgcj0iNDUiIGZpbGw9IiM5QkYiPjwvY2lyY2xlPgogICAgPC9nPgogICAgPHRleHQgeD0iMjAwIiB5PSIyODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNGRkQiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCI+SW1hZ2VuIGRlIGp1dmVuaWxlcyBhbGFiYW5kbzwvdGV4dD4KPC9zdmc+" alt="Jóvenes de G.A.N.G alabando">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- G.A.N.G Girls -->
+    <section id="gang-girls" class="section gang-girls">
+        <div class="container">
+            <div class="section-header">
+                <h2>G.A.N.G Girls</h2>
+                <div class="gold-bar"></div>
+            </div>
+            <div class="gang-girls-content">
+                <div class="gang-girls-image">
+                    <div class="image-frame">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgIDxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjMzMzIiAvPgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTUwLCAxMjApIj4KICAgICAgICA8Y2lyY2xlIHI9IjUwIiBmaWxsPSIjRkJEIj48L2NpcmNsZT4KICAgICAgICA8Y2lyY2xlIGN4PSItNDAiIHI9IjQwIiBmaWxsPSIjN0JCIj48L2NpcmNsZT4KICAgICAgICA8Y2lyY2xlIGN4PSI0MCIgY3k9Ii00MCIgcj0iMzUiIGZpbGw9IiM5QkYiPjwvY2lyY2xlPgogICAgICAgIDxjaXJjbGUgY3g9IjQwIiBjeT0iNDAiIHI9IjMwIiBmaWxsPSIjRkJEIj48L2NpcmNsZT4KICAgICAgICA8Y2lyY2xlIGN4PSItNDAiIGN5PSI0MCIgcj0iNDUiIGZpbGw9IiM5QkYiPjwvY2lyY2xlPgogICAgPC9nPgogICAgPHRleHQgeD0iMjAwIiB5PSIyODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNGRkQiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCI+Sm92ZW5lcyBtdWplcmVzIGVuIGFjdGl2aWRhZDwvdGV4dD4KPC9zdmc+" alt="G.A.N.G Girls">
+                    </div>
+                </div>
+                <div class="gang-girls-text">
+                    <h3>Ministerio de Mujeres Jóvenes</h3>
+                    <p>G.A.N.G Girls es nuestro ministerio dedicado específicamente a las jóvenes, donde encuentran un espacio seguro para crecer en su fe, desarrollar sus dones y construir amistades significativas.</p>
+                    
+                    <div class="focus-list">
+                        <div class="focus-item">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <h4>Identidad en Cristo</h4>
+                                <p>Descubrir su valor y propósito en Dios.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="focus-item">
+                            <i class="fas fa-hands"></i>
+                            <div>
+                                <h4>Relaciones Sanas</h4>
+                                <p>Construir amistades que edifiquen y animen.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="focus-item">
+                            <i class="fas fa-gem"></i>
+                            <div>
+                                <h4>Desarrollo de Dones</h4>
+                                <p>Descubrir y potenciar los talentos dados por Dios.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#contacto" class="btn-gold">Únete a G.A.N.G Girls</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities -->
+    <section id="actividades" class="section activities">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestras Actividades</h2>
+                <div class="gold-bar"></div>
+            </div>
+            
+            <div class="activities-grid">
+                <div class="activity-card fade-in">
+                    <div class="activity-icon">
+                        <i class="fas fa-church"></i>
+                    </div>
+                    <h3>Reuniones cada 15 días</h3>
+                    <p>Sabados 4:00 PM</p>
+                    <p>Tiempo de adoración, enseñanza y comunidad.</p>
+                </div>
+                
+                <div class="activity-card fade-in">
+                    <div class="activity-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Noche de Juegos</h3>
+                    <p>Último sábado de cada mes</p>
+                    <p>Diversión, risas y convivencia saludable.</p>
+                </div>
+                
+                <div class="activity-card fade-in">
+                    <div class="activity-icon">
+                        <i class="fas fa-hiking"></i>
+                    </div>
+                    <h3>Retiros Juveniles</h3>
+                    <p>Trimestralmente</p>
+                    <p>Encuentros intensivos para profundizar en Dios.</p>
+                </div>
+                
+                <div class="activity-card fade-in">
+                    <div class="activity-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Servicio Comunitario</h3>
+                    <p>Mensualmente</p>
+                    <p>Impactando positivamente nuestra comunidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Galería</h2>
+                <div class="gold-bar"></div>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgIDxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjNDQ0IiAvPgogICAgPHRleHQgeD0iMTUwIiB5PSIxNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNGRkYiIGZvbnQtc2l6ZT0iMTgiPkFkb3JhY2nDs248L3RleHQ+Cjwvc3ZnPg==" alt="Adoración">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgIDxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjNDQ0IiAvPgogICAgPHRleHQgeD0iMTUwIiB5PSIxNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNGRkYiIGZvbnQtc2l6ZT0iMTgiPkNvbXBhcnRpZW5kbzwvdGV4dD4KPC9zdmc+" alt="Compartiendo">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgIDxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjNDQ0IiAvPgogICAgPHRleHQgeD0iMTUwIiB5PSIxNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNGRkYiIGZvbnQtc2l6ZT0iMTgiPlJldGlybzwvdGV4dD4KPC9zdmc+" alt="Retiro">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgIDxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjNDQ0IiAvPgogICAgPHRleHQgeD0iMTUwIiB5PSIxNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNGRkYiIGZvbnQtc2l6ZT0iMTgiPlNlcnZpY2lvPC90ZXh0Pgo8L3N2Zz4=" alt="Servicio">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="video-section">
+                <h3>Momentos Destacados</h3>
+                <div class="video-container">
+                    <div class="video-placeholder">
+                        <i class="fas fa-play"></i>
+                        <p>Video destacado de nuestros jóvenes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leaders -->
+    <section id="lideres" class="section leaders">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestros Líderes</h2>
+                <div class="gold-bar"></div>
+            </div>
+            
+            <div class="leaders-grid">
+                <div class="leader-card fade-in">
+                    <div class="leader-image">
+                        <img src="./assets/lideres_jovenes.jfif" alt="Líder G.A.N.G">
+                    </div>
+                    <h3>Diego Garzon</h3>
+                    <h3>Tatiana Gonzalez</h3>
+                    <p>Líderes de G.A.N.G</p>
+                    <div class="leader-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join -->
+    <!-- <section id="unete" class="section join">
+        <div class="container">
+            <div class="section-header">
+                <h2>Únete a G.A.N.G</h2>
+                <div class="gold-bar"></div>
+            </div>
+            
+            <div class="join-content">
+                <div class="join-text">
+                    <p>¿Tienes entre 13 y 25 años? ¡Ven y forma parte de nuestra familia! En G.A.N.G encontrarás un lugar donde crecer espiritualmente, hacer amigos genuinos y descubrir tu propósito en Dios.</p>
+                    
+                    <div class="join-info">
+                        <div class="info-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <h4>Reuniones</h4>
+                                <p>Viernes 7:00 PM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Ubicación</h4>
+                                <p>Alcance Victoria Soacha</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Edad</h4>
+                                <p>13 a 25 años</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="join-form">
+                    <h3>¿Interesado? ¡Escríbenos!</h3>
+                    <form>
+                        <input type="text" placeholder="Nombre completo" required>
+                        <input type="email" placeholder="Correo electrónico" required>
+                        <input type="tel" placeholder="Teléfono">
+                        <select required>
+                            <option value="" disabled selected>¿A cuál ministerio te interesa unirte?</option>
+                            <option value="gang">G.A.N.G (Varones)</option>
+                            <option value="gang-girls">G.A.N.G Girls (Mujeres)</option>
+                        </select>
+                        <textarea placeholder="Mensaje" rows="4"></textarea>
+                        <button type="submit" class="btn-gold">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Alcance Victoria Soacha</h3>
+                    <p>Rescatando vidas, restaurando corazones</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="gang.html">Ministerio G.A.N.G</a></li>
+                        <li><a href="victory_home.html">Victory Home</a></li>
+                        <li><a href="index.html#nosotros">Nosotros</a></li>
+                        <li><a href="index.html#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-ministries">
+                    <h4>Nuestros Ministerios</h4>
+                    <ul>
+                        <li><a href="index.html">Alcance Victoria</a></li>
+                        <li><a href="gang.html">G.A.N.G Jóvenes</a></li>
+                        <li><a href="gang.html">G.A.N.G Girls</a></li>
+                        <li><a href="victory_home.html">Victory Home</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Soacha, Cundinamarca</p>
+                    <p><i class="fas fa-phone"></i> +57 1 234 5678</p>
+                    <p><i class="fas fa-envelope"></i> info@alcancevictoria.org</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Alcance Victoria Soacha. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/gang.js"></script>
+</body>
+</html>

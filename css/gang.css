@@ -1,0 +1,541 @@
+/* gang.css - Estilos específicos para la página G.A.N.G */
+
+/* Importar fuentes urbanas */
+@import url("https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap");
+
+/* Variables específicas para G.A.N.G */
+:root {
+  --urban-font: "Urbanist", sans-serif;
+  --accent-blue: #4a90e2;
+  --accent-purple: #9b59b6;
+  --urban-gradient: linear-gradient(
+    135deg,
+    var(--accent-blue),
+    var(--accent-purple)
+  );
+}
+
+/* Estilos generales para la página G.A.N.G */
+body {
+  font-family: var(--urban-font);
+  background-color: var(--primary-color);
+  background-image: radial-gradient(
+      circle at 15% 50%,
+      rgba(74, 144, 226, 0.1) 0%,
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 85% 30%,
+      rgba(155, 89, 182, 0.1) 0%,
+      transparent 25%
+    );
+}
+
+/* Hero Section */
+.gang-hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  padding-top: 80px;
+}
+
+.hero-content {
+  z-index: 2;
+  position: relative;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.gang-logo {
+  margin-bottom: 20px;
+}
+
+.gang-icon {
+  font-size: 4rem;
+  color: var(--gold);
+  margin-bottom: 15px;
+  animation: pulse 2s infinite;
+}
+
+.gang-title {
+  font-family: var(--urban-font);
+  font-size: 4.5rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  background: linear-gradient(
+    135deg,
+    var(--gold-light),
+    var(--gold-dark),
+    var(--accent-blue)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gang-title span {
+  color: var(--accent-blue);
+}
+
+.gang-hero h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.gang-hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.floating-icons {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.floating-icons i {
+  position: absolute;
+  color: rgba(248, 196, 113, 0.3);
+  font-size: 1.5rem;
+  animation: float 6s ease-in-out infinite;
+}
+
+.floating-icons i:nth-child(1) {
+  top: 20%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.floating-icons i:nth-child(2) {
+  top: 60%;
+  left: 15%;
+  animation-delay: 1s;
+}
+
+.floating-icons i:nth-child(3) {
+  top: 40%;
+  right: 10%;
+  animation-delay: 2s;
+}
+
+.floating-icons i:nth-child(4) {
+  top: 70%;
+  right: 20%;
+  animation-delay: 3s;
+}
+
+.floating-icons i:nth-child(5) {
+  top: 30%;
+  right: 30%;
+  animation-delay: 4s;
+}
+
+/* About Section */
+.gang-about {
+  background-color: var(--secondary-color);
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.value-item {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 10px;
+  border-left: 4px solid var(--gold);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.value-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.value-icon {
+  font-size: 2rem;
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.value-item h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: var(--gold);
+}
+
+/* G.A.N.G Girls Section */
+.gang-girls {
+  background-color: var(--primary-color);
+}
+
+.gang-girls-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.focus-list {
+  margin: 25px 0;
+}
+
+.focus-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.focus-item i {
+  font-size: 1.5rem;
+  color: var(--accent-purple);
+  margin-right: 15px;
+}
+
+.focus-item h4 {
+  margin-bottom: 5px;
+  color: var(--gold);
+}
+
+/* Activities Section */
+.activities {
+  background-color: var(--secondary-color);
+}
+
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.activity-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s;
+  border-bottom: 3px solid var(--gold);
+}
+
+.activity-card:hover {
+  transform: translateY(-10px);
+}
+
+.activity-icon {
+  font-size: 2.5rem;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.activity-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: var(--gold);
+}
+
+.activity-card p {
+  margin-bottom: 10px;
+}
+
+/* Gallery Section */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-bottom: 50px;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.1);
+}
+
+.gallery-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.gallery-item:hover .gallery-overlay {
+  opacity: 1;
+}
+
+.gallery-overlay i {
+  color: white;
+  font-size: 2rem;
+}
+
+.video-section {
+  margin-top: 40px;
+}
+
+.video-section h3 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+.video-container {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  aspect-ratio: 16/9;
+  background: #000;
+}
+
+.video-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+}
+
+.video-placeholder i {
+  font-size: 4rem;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.video-placeholder p {
+  color: white;
+  font-size: 1.2rem;
+}
+
+/* Leaders Section */
+.leaders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.leader-card {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.leader-card:hover {
+  transform: translateY(-5px);
+}
+
+.leader-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 20px;
+  border: 3px solid var(--gold);
+}
+
+.leader-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.leader-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+  color: var(--gold);
+}
+
+.leader-card p {
+  margin-bottom: 15px;
+  opacity: 0.8;
+}
+
+.leader-social {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.leader-social a {
+  color: var(--text-light);
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+
+.leader-social a:hover {
+  color: var(--gold);
+}
+
+/* Join Section */
+.join {
+  background-color: var(--secondary-color);
+}
+
+.join-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.join-info {
+  margin: 25px 0;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.info-item i {
+  font-size: 1.5rem;
+  color: var(--gold);
+  margin-right: 15px;
+}
+
+.info-item h4 {
+  margin-bottom: 5px;
+  color: var(--gold);
+}
+
+.join-form {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.join-form h3 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: var(--gold);
+}
+
+.join-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.join-form input,
+.join-form select,
+.join-form textarea {
+  padding: 12px 15px;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-light);
+  font-family: var(--urban-font);
+}
+
+.join-form input:focus,
+.join-form select:focus,
+.join-form textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+
+.join-form button {
+  margin-top: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+  .about-content,
+  .gang-girls-content,
+  .join-content {
+    grid-template-columns: 1fr;
+  }
+
+  .gang-title {
+    font-size: 3.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .gang-title {
+    font-size: 2.8rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .activities-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .gang-title {
+    font-size: 2.2rem;
+  }
+
+  .gang-hero h2 {
+    font-size: 1.4rem;
+  }
+
+  .value-item,
+  .activity-card,
+  .leader-card {
+    padding: 20px;
+  }
+}
